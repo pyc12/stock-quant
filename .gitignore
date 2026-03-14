@@ -1,0 +1,12 @@
+﻿.opencode/
+.openclaw/
+backend/
+frontend/
+data/
+*.pyc
+__pycache__/
+node_modules/
+*.db
+*.exe
+*.log
+.env

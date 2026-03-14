@@ -1,0 +1,87 @@
+/* 全局样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f5f5;
+}
+
+/* 涨跌颜色（A股习惯） */
+.up {
+  color: #ee0a24 !important;
+}
+
+.down {
+  color: #07c160 !important;
+}
+
+/* 卡片样式 */
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f5f5;
+}
+
+/* Vant 组件样式覆盖 */
+.van-cell-group--inset {
+  margin: 0;
+  margin-bottom: 15px;
+}
+
+.van-nav-bar {
+  background: #fff;
+}
+
+.van-tabbar {
+  background: #fff;
+}
+
+/* 加载状态 */
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+/* 空状态 */
+.empty-container {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* 价格样式 */
+.price-up {
+  color: #ee0a24;
+}
+
+.price-down {
+  color: #07c160;
+}
+
+.price-flat {
+  color: #999;
+}

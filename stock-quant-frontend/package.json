@@ -1,0 +1,25 @@
+{
+  "name": "stock-quant-frontend",
+  "version": "1.0.0",
+  "description": "A股量化信号平台 - 前端",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.3.8",
+    "vue-router": "^4.2.5",
+    "vant": "^4.7.3",
+    "axios": "^1.6.2",
+    "echarts": "^5.4.3",
+    "dayjs": "^1.11.10"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.5.1",
+    "vite": "^5.0.4",
+    "unplugin-vue-components": "^0.25.2",
+    "@vant/auto-import-resolver": "^1.2.1"
+  }
+}
